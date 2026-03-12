@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Limpia tu casa - Profesionales</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --azul-agua: #0d6efd;
+      --blanco-limpieza: #ffffff;
+      --verde-naturaleza: #198754;
+    }
+    body { background-color: var(--blanco-limpieza); }
+    .navbar { background-color: var(--azul-agua) !important; }
+    .navbar-brand, .nav-link { color: white !important; }
+    .card { border-radius: 12px; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 6px 15px rgba(0,0,0,0.1); }
+    .btn-verde { background-color: var(--verde-naturaleza); color: white; }
+    .btn-verde:hover { background-color: #146c43; color: white; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Limpia tu casa</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="../inicio.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="../servicios.html">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="agendamiento.html">Agendar</a></li>
+        <li class="nav-item"><a class="nav-link active" href="profecionales.html">Profesionales</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PROFESIONALES -->
+<section class="py-5">
+  <div class="container">
+    <h1 class="text-center fw-bold text-primary mb-5">Nuestros Profesionales</h1>
+    <div class="row g-4" id="profesionalesCatalogo">
+      <div class="col-12">
+        <div class="alert alert-info">Cargando profesionales...</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4 text-center text-white" style="background-color: var(--azul-agua);">
+  <p class="mb-0">© 2025 Limpia tu casa - Todos los derechos reservados.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../scripts/profecionales.js"></script>
+</body>
+</html>

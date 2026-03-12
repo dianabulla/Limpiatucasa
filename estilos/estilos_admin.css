@@ -1,0 +1,65 @@
+
+    :root {
+      --azul-agua: #0d6efd;
+      --blanco-limpieza: #ffffff;
+      --verde-naturaleza: #198754;
+    }
+    body { background-color: #f8f9fa; }
+    .navbar { background-color: var(--azul-agua) !important; }
+    .navbar-brand, .nav-link { color: white !important; }
+    table { background: white; border-radius: 8px; overflow: hidden; }
+    th { background-color: var(--azul-agua); color: white; }
+  admin_profecionales
+    :root {
+      --azul-agua: #0d6efd;
+      --blanco-limpieza: #ffffff;
+      --verde-naturaleza: #198754;
+    }
+    body { background-color: #f8f9fa; }
+    .navbar { background-color: var(--azul-agua) !important; }
+    .navbar-brand, .nav-link { color: white !important; }
+    .card { border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+    .card img { border-top-left-radius: 12px; border-top-right-radius: 12px; height: 200px; object-fit: cover; }
+  admin_servicios
+    :root {
+      --azul-agua: #0d6efd;
+      --blanco-limpieza: #ffffff;
+      --verde-naturaleza: #198754;
+    }
+    body { background-color: #f8f9fa; }
+    .navbar { background-color: var(--azul-agua) !important; }
+    .navbar-brand, .nav-link { color: white !important; }
+    .card { border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+    .card img { border-top-left-radius: 12px; border-top-right-radius: 12px; height: 200px; object-fit: cover; }
+  panel_admin
+    :root {
+      --azul-agua: #0d6efd;
+      --blanco-limpieza: #ffffff;
+      --verde-naturaleza: #198754;
+    }
+    body { background-color: #f8f9fa; }
+    .navbar { background-color: var(--azul-agua) !important; }
+    .navbar-brand, .nav-link { color: white !important; }
+    .card {
+      border-radius: 12px;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }  
+
+    servicios agendados
+    :root {
+      --azul-agua: #0d6efd;
+      --blanco-limpieza: #ffffff;
+      --verde-naturaleza: #198754;
+    }
+    body { background-color: #f8f9fa; }
+    .navbar { background-color: var(--azul-agua) !important; }
+    .navbar-brand, .nav-link { color: white !important; }
+    table { background: white; border-radius: 8px; overflow: hidden; }
+    th { background-color: var(--azul-agua); color: white; }
+    select { min-width: 140px; }
+  
+  
